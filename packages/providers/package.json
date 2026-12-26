@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@agentic-os/shared": "*",
-    "zod": "^3.23.8"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "typescript": "~6.0.2"
